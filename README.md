@@ -13,16 +13,16 @@
 
 <h3>Progresso da tradução</h3>
 <pre>
-Capítulo 1: Selo        [▓▓▓▓▓▓▓▓▓▓] 100%
-Capítulo 2: Morte       [▓▓▓▓▓░░░░░] 50%
-Capítulo 3: Encontro    [░░░░░░░░░░] 00%
-Capítulo 4: Purgatório  [░░░░░░░░░░] 00%
-Capítulo 5: Shangri-La  [░░░░░░░░░░] 00%
-Capítulo 6: Lama        [░░░░░░░░░░] 00%  
-Capítulo 7: Dente       [░░░░░░░░░░] 00%
-Capítulo 8: Blood Drive [░░░░░░░░░░] 00%
+Cap. 1: Selo        [▓▓▓▓▓▓▓▓▓▓] 100%
+Cap. 2: Morte       [▓▓▓▓▓▓░░░░] 60%
+Cap. 3: Encontro    [░░░░░░░░░░] 00%
+Cap. 4: Purgatório  [░░░░░░░░░░] 00%
+Cap. 5: Shangri-La  [░░░░░░░░░░] 00%
+Cap. 6: Lama        [░░░░░░░░░░] 00%  
+Cap. 7: Dente       [░░░░░░░░░░] 00%
+Cap. 8: Blood Drive [░░░░░░░░░░] 00%
 <br>
-Progresso Total:        [▓▓░░░░░░░░] 25%
+Progresso Total:    [▓▓░░░░░░░░] 30,43%
 </pre>
 <br>
 
@@ -85,5 +85,5 @@ Progresso Total:        [▓▓░░░░░░░░] 25%
 
 
 <hr>
-<p><small>Última atualização: 12/10/2026.</small></p>
+<p><small>Última atualização: 08/11/2026.</small></p>
 <p><small>Kikachan Games (Desde 2024) <a href="https://kikachangames.github.io/projetos/">Projetos</a> - <a href="https://twitter.com/kikachangames/" target="_blank">X</a> - <a href="https://discord.gg/jsm8yKtu2E" target="_blank">Discord</a> - <a href="https://kikachan-games.itch.io/" target="_blank">Itch</a></small></p>
