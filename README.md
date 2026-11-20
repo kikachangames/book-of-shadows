@@ -82,8 +82,8 @@ Progresso Total:    [▓▓░░░░░░░░] 30,43%
 <p>Em breve...<p/>
 <br/>
   
-
+<iframe src="https://store.steampowered.com/widget/778390/?t=Explore os eventos que antecederam, acompanharam e sucederam a tragédia de Corpse Party. Através de linhas do tempo alternativas e cenas inéditas nos corredores da Heavenly Host, o jogo revela os destinos sombrios que poderiam ter sido evitados, o passado dos professores e alunos, as consequências enfrentadas pelos sobreviventes e a origem da terrível maldição ligada ao Livro das Sombras." frameborder="0" width="100%" height="190"></iframe>
 
 <hr>
-<p><small>Última atualização: 08/11/2026.</small></p>
+<p><small>Última atualização: 20/11/2026.</small></p>
 <p><small>Kikachan Games (Desde 2024) <a href="https://kikachangames.github.io/projetos/">Projetos</a> - <a href="https://twitter.com/kikachangames/" target="_blank">X</a> - <a href="https://discord.gg/jsm8yKtu2E" target="_blank">Discord</a> - <a href="https://kikachan-games.itch.io/" target="_blank">Itch</a></small></p>
