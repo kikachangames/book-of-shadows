@@ -48,25 +48,19 @@ Progresso Total:    [▓▓▓▓░░░░░░] 40%
 
 <h3>Equipe</h3>
 
-<div>
-<div style="display:inline-block;vertical-align:top;">
-<img src="https://kikachangames.github.io/air/manolo.png" width="160">
-</div>
-<div style="display:inline-block;">
-<p><b>Manolo-chan</b></p>
-<p>Tradução e edição de imagens.</p>
-</div>
-<br/>
+<p>
+<img src="https://kikachangames.github.io/air/manolo.png" width="160" align="left" hspace="10">
+<b>Manolo-chan</b><br>
+Tradução e edição de imagens.
+</p>
+<br clear="left">
 
-<div>
-<div style="display:inline-block;vertical-align:top;">
-<img src="https://kikachangames.github.io/higanbana2/0mateus.png" width="160">
-</div>
-<div style="display:inline-block;">
-<p><b>0Mateus</b></p>
-<p>Tradução de vídeos e revisão.</p>
-</div>
-<br/>
+<p>
+<img src="https://kikachangames.github.io/higanbana2/0mateus.png" width="160" align="left" hspace="10">
+<b>0Mateus</b><br>
+Tradução de vídeos e revisão.
+</p>
+<br clear="left">
 <br/>
 
 <h3>Agradecimentos</h3>
