@@ -50,15 +50,18 @@ Progresso Total:    [▓▓▓▓░░░░░░] 40%
 
 <p>
 <img src="https://kikachangames.github.io/air/manolo.png" width="160" align="left" hspace="10">
-<b>Manolo-chan</b><br>
-Tradução e edição de imagens.
+<b>Manolo-chan</b><br><br>
+Tradução de scripts.<br>
+Edição de imagens.
 </p>
 <br clear="left">
 
 <p>
 <img src="https://kikachangames.github.io/higanbana2/0mateus.png" width="160" align="left" hspace="10">
 <b>0Mateus</b><br>
-Tradução de vídeos e revisão.
+Tradução de vídeos.<br>
+Revisão.<br>
+Controle de qualidade.  
 </p>
 <br clear="left">
 <br/>
