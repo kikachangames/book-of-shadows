@@ -13,16 +13,16 @@
 
 <h3>Progresso da tradução</h3>
 <pre>
-Cap. 1: Selo        [▓▓▓▓▓▓▓▓▓▓] 100%
-Cap. 2: Morte       [▓▓▓▓▓▓░░░░] 60%
-Cap. 3: Encontro    [░░░░░░░░░░] 00%
-Cap. 4: Purgatório  [░░░░░░░░░░] 00%
-Cap. 5: Shangri-La  [░░░░░░░░░░] 00%
-Cap. 6: Lama        [░░░░░░░░░░] 00%  
-Cap. 7: Dente       [░░░░░░░░░░] 00%
-Cap. 8: Blood Drive [░░░░░░░░░░] 00%
+#1: Selo        [▓▓▓▓▓▓▓▓▓▓] 100%
+#2: Morte       [▓▓▓▓▓▓▓▓▓▓] 100%
+#3: Encontro    [▓▓▓░░░░░░░] 33%
+#4: Purgatório  [░░░░░░░░░░] 00%
+#5: Shangri-La  [░░░░░░░░░░] 00%
+#6: Lama        [░░░░░░░░░░] 00%  
+#7: Dente       [░░░░░░░░░░] 00%
+#8: Blood Drive [░░░░░░░░░░] 00%
 <br>
-Progresso Total:    [▓▓░░░░░░░░] 30,43%
+Progresso Total:    [▓▓▓▓░░░░░░] 40%
 </pre>
 <br>
 
@@ -85,5 +85,5 @@ Progresso Total:    [▓▓░░░░░░░░] 30,43%
 <iframe src="https://store.steampowered.com/widget/778390/?t=Explore os eventos que antecederam, acompanharam e sucederam a tragédia de Corpse Party. Através de linhas do tempo alternativas e cenas inéditas nos corredores da Heavenly Host, o jogo revela os destinos sombrios que poderiam ter sido evitados, o passado dos professores e alunos, as consequências enfrentadas pelos sobreviventes e a origem da terrível maldição ligada ao Livro das Sombras." frameborder="0" width="100%" height="190"></iframe>
 
 <hr>
-<p><small>Última atualização: 20/11/2026.</small></p>
+<p><small>Última atualização: 19/12/2026.</small></p>
 <p><small>Kikachan Games (Desde 2024) <a href="https://kikachangames.github.io/projetos/">Projetos</a> - <a href="https://twitter.com/kikachangames/" target="_blank">X</a> - <a href="https://discord.gg/jsm8yKtu2E" target="_blank">Discord</a> - <a href="https://kikachan-games.itch.io/" target="_blank">Itch</a></small></p>
