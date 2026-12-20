@@ -58,7 +58,7 @@ Edição de imagens.
 
 <p>
 <img src="https://kikachangames.github.io/higanbana2/0mateus.png" width="160" align="left" hspace="10">
-<b>0Mateus</b><br>
+<b>0Mateus</b><br><br>
 Tradução de vídeos.<br>
 Revisão.<br>
 Controle de qualidade.  
